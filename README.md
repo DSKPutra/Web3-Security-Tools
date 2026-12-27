@@ -180,3 +180,15 @@ Xmind Link: https://xmind.works/share/zfdeD07U
 [https://github.com/shantanhunt/Smart-Contract-Auditor-Tools-and-Techniques](https://github.com/shantanhunt/Smart-Contract-Auditor-Tools-and-Techniques)   
 [https://github.com/Anugrahsr/Awesome-web3-Security](https://github.com/Anugrahsr/Awesome-web3-Security) </br>
 [https://github.com/RektifyAI/auditing-demystified](https://github.com/RektifyAI/auditing-demystified)
+
+---
+
+## Related Collection
+
+Learning Web3 security beyond tools? See
+[**All About Web3 Security**](https://github.com/DSKPutra/All-About-Web3-Security) —
+vulnerable CTFs, vulnerability mind maps, auditor roadmap, bug-bounty platforms,
+and audit-report archives in one open collection. If it helps you, a star there
+helps other learners find it.
+
+Maintained by Dea Saka Kurnia Putra ([@DSKPutra](https://github.com/DSKPutra)).
