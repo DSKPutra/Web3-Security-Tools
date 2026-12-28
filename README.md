@@ -1,3 +1,20 @@
+<div align="center">
+
+# Web3 Security Tools
+
+**Curated tools for securing blockchain infrastructure and smart contracts.**
+
+<img alt="topic" src="https://img.shields.io/badge/topic-web3-security-064e3b?style=flat-square">
+<img alt="maintainer" src="https://img.shields.io/badge/maintainer-Dea%20Saka%20Kurnia%20Putra-0f766e?style=flat-square">
+<img alt="stars" src="https://img.shields.io/github/stars/DSKPutra/Web3-Security-Tools?style=flat-square&color=facc15">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/DSKPutra/Web3-Security-Tools?style=flat-square">
+
+Maintained by [Dea Saka Kurnia Putra](https://github.com/DSKPutra) - AI Security & Blockchain - [PutraTalks](https://putratalks.vercel.app/)
+
+</div>
+
+---
+
 # Web3 Security Tools:
 
 Web3 security tools are critical components of a secure blockchain infrastructure. They allow developers to secure the applications and networks running on the blockchain, as well as provide a way to detect and investigate any potential malicious activity.
